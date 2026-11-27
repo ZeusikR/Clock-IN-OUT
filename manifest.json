@@ -1,0 +1,14 @@
+{
+  "id": "/Clock-IN-OUT/",
+  "name": "Clock In & Out Tacho",
+  "short_name": "ClockInOut",
+  "start_url": "/Clock-IN-OUT/index.html",
+  "scope": "/Clock-IN-OUT/",
+  "display": "standalone",
+  "background_color": "#1b242a",
+  "theme_color": "#1b242a",
+  "icons": [
+    { "src": "ikona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "ikona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
